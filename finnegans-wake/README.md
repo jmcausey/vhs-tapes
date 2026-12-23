@@ -1,12 +1,10 @@
 # vhs-tapes/finnegans-wake
 
-# debug stage
+# Goal: scrape https://archive.org/stream/in.ernet.dli.2015.207614/2015.207614.Finnegans-Wake_djvu.txt
+	* clean TXT
+	* pv -qL TXT via vhs into gif screencast
 
-# testing 
-
-jon@laptop-2 ~/dev/vhs-tapes/finnegans-wake [main *]
-± % ll                                                                                            !9543
-total 38M
+# Directory 
 2015.207614.Finnegans-Wake_djvu.txt - what the link downloads
 2015.207614.Finnegans-Wake_djvu_cleaned.txt - text cleaned of on wanted characters
 finnegans.tape - process via vhs then slow with ffmpeg
